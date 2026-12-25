@@ -1,24 +1,20 @@
 <img src="./banner.svg" width="100%" alt="Shafan Z · AI and ML student and Python developer building study tools with citations and computer vision apps">
 
 <p align="center">
-  <a href="https://my-portfolio-six-beta-30.vercel.app/"><b>Portfolio</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/by-shafan/our-kasc-ai"><b>Final-year project</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/by-shafan/defectra-ai/blob/main/docs/DEMO.md"><b>Visual inspection demo</b></a>
+  <a href="https://my-portfolio-six-beta-30.vercel.app/"><img width="32%" src="./assets/portfolio.svg" alt="Portfolio"></a>
+  <a href="https://github.com/by-shafan/our-kasc-ai"><img width="32%" src="./assets/kasc.svg" alt="OUR KASC AI"></a>
+  <a href="https://github.com/by-shafan/defectra-ai/blob/main/docs/DEMO.md"><img width="32%" src="./assets/defectra.svg" alt="DEFECTRA AI walkthrough"></a>
 </p>
 
-## Hi, I’m Shafan 👋
+## What I build
 
-I’m a final-year **B.Sc. Artificial Intelligence and Machine Learning** student at **Kongunadu Arts and Science College** in Coimbatore, India (2024–2027).
+I build AI tools that let people check the results. A student can jump from an answer to the **page that supports it**. An inspector can compare a photo with a **heatmap of the defect**.
 
-When an AI model gives me an answer, my next question is **“How can I check it?”** I build Python tools that let students trace answers to a page in their notes and inspectors see exactly where a model spotted a defect.
-
-I completed an internship at **Livewire Private Limited** and am looking for entry-level roles in **AI/ML engineering and Python development**. I’m currently exploring local language models with Ollama and learning how to build AI agents.
+I’m finishing my **B.Sc. in AI & Machine Learning** at Kongunadu Arts and Science College in Coimbatore (2024–2027). I interned at **Livewire Private Limited** and am looking for entry-level Python and AI/ML roles.
 
 ## [OUR KASC AI](https://github.com/by-shafan/our-kasc-ai) · Final-year project
 
-When a student asks a question about a lecture, the answer should be easy to trace back to the course notes. I built a learning platform where faculty upload PDFs, administrators approve them, and students can check each answer against the cited pages.
-
-The retrieval pipeline keeps page numbers attached to each passage. It searches approved material with **pgvector** before sending the relevant passages to **Gemini**. The app uses **FastAPI**, **React** and **Supabase**.
+Faculty upload course PDFs and administrators approve them. When a student asks a question, **pgvector** searches only approved material. Each passage keeps its page number so the student can check **Gemini’s** answer against the original notes. I built the app with **FastAPI**, **React** and **Supabase**.
 
 ## Selected projects
 

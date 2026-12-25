@@ -1,23 +1,48 @@
-# Shafan Z
+<img src="./banner.svg" width="100%" alt="Shafan Z · Python developer · AI and Machine Learning">
 
-**Applied AI · Python** &nbsp; / &nbsp; [Portfolio](https://my-portfolio-six-beta-30.vercel.app/)
+<p align="center">
+  <a href="https://my-portfolio-six-beta-30.vercel.app/"><b>Portfolio</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/by-shafan/our-kasc-ai"><b>Final-year project</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/by-shafan/defectra-ai/blob/main/docs/DEMO.md"><b>Visual inspection demo</b></a>
+</p>
 
-I build tools that let people check what a model found. In DEFECTRA AI, that means comparing a heatmap with the original photo. In ScholarRAG, it means jumping from an answer to the passage that supports it.
+## Hi, I’m Shafan 👋
 
-## [DEFECTRA AI](https://github.com/by-shafan/defectra-ai) · Visual inspection
+I’m a final-year **B.Sc. Artificial Intelligence and Machine Learning** student at **Kongunadu Arts and Science College** in Coimbatore, India (2024–2027).
 
-Can you spot the damage on the bottle rim? Drag the divider in the app to see where the model flagged a defect. The inspection station runs locally and saves each review in SQLite.
+When an AI model gives me an answer, my next question is **“How can I check it?”** I build Python tools that let students trace answers to a page in their notes and inspectors see exactly where a model spotted a defect.
 
-[![DEFECTRA AI comparison view showing a damaged bottle rim and its anomaly heatmap](https://raw.githubusercontent.com/by-shafan/defectra-ai/main/docs/screenshots/compare.png)](https://github.com/by-shafan/defectra-ai/blob/main/docs/DEMO.md)
+I completed an internship at **Livewire Private Limited** and am looking for entry-level roles in **AI/ML engineering and Python development**. I’m currently exploring local language models with Ollama and learning how to build AI agents.
 
-[Try the walkthrough](https://github.com/by-shafan/defectra-ai/blob/main/docs/DEMO.md) &nbsp; · &nbsp; [How the detector works](https://github.com/by-shafan/defectra-ai/blob/main/docs/MODEL.md)
+## [OUR KASC AI](https://github.com/by-shafan/our-kasc-ai) · Final-year project
 
-## More projects
+When a student asks a question about a lecture, the answer should be easy to trace back to the course notes. I built a learning platform where faculty upload PDFs, administrators approve them, and students can check each answer against the cited pages.
 
-| Project | What you can explore |
-| --- | --- |
-| [ScholarRAG](https://github.com/by-shafan/scholar-rag) | Search textbooks and lecture transcripts. Inspect the passages retrieved for a question before asking a language model to answer. |
-| [CollectIQ](https://github.com/by-shafan/CollectIQ) | See how a desktop app uses payment forecasts to help a collections team prioritize follow-ups. |
-| [Fraud detection](https://github.com/by-shafan/fraud_detection) | Compare three classifiers on imbalanced transactions. Only the training data is resampled, so evaluation reflects the original class balance. |
+The retrieval pipeline keeps page numbers attached to each passage. It searches approved material with **pgvector** before sending the relevant passages to **Gemini**. The app uses **FastAPI**, **React** and **Supabase**.
 
-I use **PyTorch** and **scikit-learn** for modeling, **Streamlit** and **PySide6** for interfaces, and **SQLite** for local storage.
+## Selected projects
+
+| Project | What you can try |
+| :--- | :--- |
+| [**DEFECTRA AI**](https://github.com/by-shafan/defectra-ai) | Compare a damaged bottle rim with its anomaly heatmap. [Try the walkthrough](https://github.com/by-shafan/defectra-ai/blob/main/docs/DEMO.md). |
+| [**ScholarRAG**](https://github.com/by-shafan/scholar-rag) | Search textbooks and YouTube lectures. Inspect the passages retrieved for a question before generating an answer. |
+| [**CollectIQ**](https://github.com/by-shafan/CollectIQ) | Use payment forecasts to prioritize follow-ups in a desktop app. |
+| [**Fraud detection**](https://github.com/by-shafan/fraud_detection) | Compare three classifiers on imbalanced transactions while keeping the original class balance in the test set. |
+| [**Quiz Assistant**](https://github.com/by-shafan/quiz-assistant) | Capture a practice question on Windows and ask Gemini to explain its suggested answer. |
+
+<details>
+<summary><b>See DEFECTRA AI inspect a bottle rim</b></summary>
+
+[![Original bottle rim and defect heatmap in DEFECTRA AI](https://raw.githubusercontent.com/by-shafan/defectra-ai/main/docs/screenshots/compare.png)](https://github.com/by-shafan/defectra-ai/blob/main/docs/MODEL.md)
+
+[How the detector works](https://github.com/by-shafan/defectra-ai/blob/main/docs/MODEL.md)
+
+</details>
+
+## Tools I use
+
+- **Modeling and evaluation** · Python, NumPy, pandas, scikit-learn, PyTorch
+- **Search and language models** · Embeddings, retrieval-augmented generation (RAG), pgvector, Ollama
+- **Applications and data** · FastAPI, Streamlit, PySide6, React, SQL, SQLite
+
+<p align="center"><a href="https://my-portfolio-six-beta-30.vercel.app/#contact"><b>Get in touch through my portfolio →</b></a></p>

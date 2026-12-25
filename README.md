@@ -1,4 +1,4 @@
-<img src="./banner.svg" width="100%" alt="Shafan Z · Python developer · AI and Machine Learning">
+<img src="./banner.svg" width="100%" alt="Shafan Z · AI and ML student and Python developer building study tools with citations and computer vision apps">
 
 <p align="center">
   <a href="https://my-portfolio-six-beta-30.vercel.app/"><b>Portfolio</b></a> &nbsp; · &nbsp;
@@ -39,10 +39,29 @@ The retrieval pipeline keeps page numbers attached to each passage. It searches 
 
 </details>
 
-## Tools I use
+## Tech stack
+
+<p align="center">
+  <img src="./assets/icons/python.svg" alt="Python" title="Python" width="46" height="46">&nbsp;&nbsp;
+  <img src="./assets/icons/numpy.svg" alt="NumPy" title="NumPy" width="46" height="46">&nbsp;&nbsp;
+  <img src="./assets/icons/scikitlearn.svg" alt="scikit-learn" title="scikit-learn" width="46" height="46">&nbsp;&nbsp;
+  <img src="./assets/icons/pytorch.svg" alt="PyTorch" title="PyTorch" width="46" height="46">&nbsp;&nbsp;
+  <img src="./assets/icons/fastapi.svg" alt="FastAPI" title="FastAPI" width="46" height="46">&nbsp;&nbsp;
+  <img src="./assets/icons/react.svg" alt="React" title="React" width="46" height="46">&nbsp;&nbsp;
+  <img src="./assets/icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="46" height="46">&nbsp;&nbsp;
+  <img src="./assets/icons/git.svg" alt="Git" title="Git" width="46" height="46">
+</p>
 
 - **Modeling and evaluation** · Python, NumPy, pandas, scikit-learn, PyTorch
 - **Search and language models** · Embeddings, retrieval-augmented generation (RAG), pgvector, Ollama
-- **Applications and data** · FastAPI, Streamlit, PySide6, React, SQL, SQLite
+- **Applications and data** · FastAPI, Streamlit, PySide6, React, PostgreSQL, SQLite
+
+## GitHub activity
+
+<a href="https://github.com/by-shafan?tab=repositories">
+  <img src="https://raw.githubusercontent.com/by-shafan/by-shafan/profile-data/activity.svg" width="100%" alt="My GitHub activity over the last 28 days, with daily contributions, active days, public repository count and stars received">
+</a>
+
+<sub>Contributions and active days cover the last 28 days. Repository and star counts include all my public projects except forks.</sub>
 
 <p align="center"><a href="https://my-portfolio-six-beta-30.vercel.app/#contact"><b>Get in touch through my portfolio →</b></a></p>

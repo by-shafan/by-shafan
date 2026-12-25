@@ -5,6 +5,26 @@
  <linearGradient id="line" x1="0" x2="1" y1="0" y2=".6"><stop stop-color="#b9adff"/><stop offset=".46" stop-color="#8576ff"/><stop offset="1" stop-color="#5df5de"/></linearGradient>
  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#929ae0" opacity=".24"/></pattern>
  <clipPath id="border"><rect width="1200" height="304" rx="21"/></clipPath>
+ <clipPath id="intro"><rect class="type short" y="-32" width="544" height="44"/></clipPath>
+ <clipPath id="study"><rect class="type second" y="-32" width="608" height="44"/></clipPath>
+ <clipPath id="vision"><rect class="type third" y="-32" width="608" height="44"/></clipPath>
+ <style>
+   .extra, .cursor { opacity: 0 }
+   @media (prefers-reduced-motion: no-preference) {
+     .extra { opacity: 1 }
+     .type { animation: reveal 18s steps(38,end) infinite; --start: -608px }
+     .short { --start: -544px; animation-timing-function: steps(34,end) }
+     .second { animation-delay: -12s }
+     .third { animation-delay: -6s }
+     .cursor { fill: #78efdb }
+   }
+   @keyframes reveal {
+     0% { transform: translateX(var(--start)); opacity: 1 }
+     11%, 29% { transform: translateX(0); opacity: 1 }
+     33.32% { transform: translateX(var(--start)); opacity: 1 }
+     33.33%, 100% { transform: translateX(var(--start)); opacity: 0 }
+   }
+ </style>
  <style>@media(prefers-reduced-motion:no-preference){#wave{animation:drift 9s ease-in-out infinite alternate;transform-origin:920px 152px}}@keyframes drift{to{transform:rotate(10deg)}}</style>
 </defs>
 <g clip-path="url(#border)">
@@ -111,5 +131,12 @@
 <path stroke="#67ebda" stroke-width="4" d="M62 65h40"/>
 <text x="119" y="72" fill="#77efe0" font-family="Consolas,monospace" font-size="22" letter-spacing="3">@by-shafan</text>
 <text x="57" y="176" font-size="96" font-weight="700" letter-spacing="-4" fill="#f7f8ff">Shafan Z<tspan fill="#78efdb">.</tspan></text>
-<text x="63" y="239" font-size="31" fill="#d9defa">Python developer · AI &amp; Machine Learning</text>
+<g transform="translate(63 239)" font-family="Consolas,monospace" font-size="27" fill="#d9defa">
+  <text clip-path="url(#intro)" textLength="544" lengthAdjust="spacingAndGlyphs">AI &amp; ML student. Python developer.</text>
+  <text class="extra" clip-path="url(#study)" textLength="608" lengthAdjust="spacingAndGlyphs">I build study tools that cite sources.</text>
+  <text class="extra" clip-path="url(#vision)" textLength="608" lengthAdjust="spacingAndGlyphs">I use computer vision to find defects.</text>
+  <rect class="type short cursor" x="546" y="-23" width="3" height="29"/>
+  <rect class="type second cursor" x="610" y="-23" width="3" height="29"/>
+  <rect class="type third cursor" x="610" y="-23" width="3" height="29"/>
+</g>
 </g></g></svg>

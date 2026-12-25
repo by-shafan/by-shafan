@@ -1,9 +1,9 @@
 <img src="./banner.svg" width="100%" alt="Shafan Z · AI and ML student and Python developer building study tools with citations and computer vision apps">
 
 <p align="center">
-  <a href="https://my-portfolio-six-beta-30.vercel.app/"><img width="32%" src="./assets/portfolio.svg" alt="Portfolio"></a>
-  <a href="https://github.com/by-shafan/our-kasc-ai"><img width="32%" src="./assets/kasc.svg" alt="OUR KASC AI"></a>
-  <a href="https://github.com/by-shafan/defectra-ai/blob/main/docs/DEMO.md"><img width="32%" src="./assets/defectra.svg" alt="DEFECTRA AI walkthrough"></a>
+  <a href="https://my-portfolio-six-beta-30.vercel.app/"><img width="24%" src="./assets/portfolio.svg" alt="Portfolio"></a>
+  <a href="https://github.com/by-shafan/our-kasc-ai"><img width="24%" src="./assets/kasc.svg" alt="OUR KASC AI"></a>
+  <a href="https://github.com/by-shafan/defectra-ai/blob/main/docs/DEMO.md"><img width="24%" src="./assets/defectra.svg" alt="DEFECTRA AI walkthrough"></a>
 </p>
 
 ## What I build
